@@ -1,0 +1,101 @@
+company_name,sector,employees,pr_text,anglicism_score
+CloudNova GmbH,Tech,150,Unser Team entwickelt smarte Cloud Solutions. Wir fokussieren uns auf agiles Project Management.,0.38461538461538464
+ByteCore Systems,Tech,45,Mit Big Data Analytics steigern wir die Performance. Unser Workflow ist komplett digitalisiert.,0.38461538461538464
+NexusIT,Tech,850,Das Tech-Start-up bietet innovative Software Services. Wir optimieren die Customer Journey stetig.,0.36363636363636365
+DataSphere,Tech,230,Als Leader im IT-Consulting bieten wir High-End Solutions. Unser Support-Team arbeitet remote.,0.3333333333333333
+WebPulse,Tech,12,Wir designen Next-Gen Apps für mobile Devices. User Experience steht bei unserer Agency im Fokus.,0.35714285714285715
+QuantumNet,Tech,300,Unser IT-Department pusht neue Features ins Deployment. Der Release-Cycle wird dadurch beschleunigt.,0.2
+AI-Vision,Tech,67,Machine Learning Algorithmen sind unser Core Product. Wir bieten smarte AI-Lösungen für B2B-Clients.,0.5454545454545454
+SmartSync,Tech,110,Das neue Update verbessert die Usability unserer Plattform. Unser Development-Team leistet großartige Arbeit.,0.16666666666666666
+TechFlow,Tech,80,Wir integrieren Blockchain-Technologie in bestehende Frameworks. Security und Privacy sind unsere Priorität.,0.36363636363636365
+CodeCraft,Tech,25,Die Developer in unserem Hub schreiben sauberen Code. Wir nutzen Open-Source Tools für das Backend.,0.2857142857142857
+CyberShield,Tech,400,Unsere Firewall bietet ultimativen Protection-Service. Wir monitoren Netzwerke gegen Cyber-Threats.,0.125
+LogicWorks,Tech,55,Das Dashboard liefert Real-Time Insights für Manager. Data Science ist die DNA unseres Unternehmens.,0.3076923076923077
+NetStream,Tech,190,Wir hosten skalierbare Server-Infrastrukturen in der Cloud. Downtime ist für uns kein Issue.,0.25
+AppForge,Tech,40,Mobile Development und UI-Design sind unsere Stärken. Wir launchen regelmäßig Top-Apps im Store.,0.45454545454545453
+PixelStorm,Tech,15,Als kreative Digital-Agency kreieren wir coolen Content. Unser Marketing-Team nutzt Social Media.,0.5
+DevBoost,Tech,75,Wir bieten API-Integrationen für E-Commerce Plattformen. Der Setup-Prozess ist extrem nutzerfreundlich.,0.125
+SysAdmin24,Tech,320,Unser IT-Support kümmert sich um Ihr Network. Managed Services sind unsere absolute Expertise.,0.25
+InnoSoft,Tech,500,Wir entwickeln Enterprise Software für globale Player. Das Update bringt ein komplett neues Interface.,0.35714285714285715
+CloudBridge,Tech,90,Hybrid-Cloud Solutions verbinden lokale Server mit dem Web. Unser Consulting hilft bei der Migration.,0.3076923076923077
+DataMind,Tech,34,Predictive Analytics generieren Value für unsere Stakeholder. Wir transformieren rohe Daten in Business Intelligence.,0.5
+TechNova,Tech,120,Virtual Reality Headsets sind unser neuestes Gadget. Das Immersive Experience Set begeistert die Gamer-Community.,0.5384615384615384
+FutureWeb,Tech,60,Frontend und Backend Development aus einer Hand. Wir coden Web-Anwendungen mit den neuesten Frameworks.,0.3076923076923077
+ByteFusion,Tech,210,Unsere Datenbank-Architektur garantiert High Availability. Load Balancing optimiert den Traffic.,0.6666666666666666
+LogicCloud,Tech,85,Software as a Service ist unser Subscription-Modell. Das Pricing ist transparent und fair für alle User.,0.4666666666666667
+NetPulse,Tech,140,Internet of Things verbindet Smart Devices weltweit. Unser Protocol sorgt für schnelle Data-Transmission.,0.25
+CapitalTrust,Finance,1200,Unser Wealth Management bietet exklusive Investment Solutions. Wir maximieren die Returns für unsere Shareholder.,0.35714285714285715
+FinInvest,Finance,450,Mit modernem Risk Management sichern wir Ihre Assets. Unser Consulting-Team berät Sie gerne beim Trading.,0.42857142857142855
+EuroBank,Finance,5000,Wir launchen einen neuen Hedge Fund für institutionelle Investors. Trading und Performance stehen im Mittelpunkt.,0.3333333333333333
+ValueInvest,Finance,320,Das Corporate Banking bietet flexible Cashflow-Lösungen. Wir sind Ihr Partner für strategisches Growth.,0.5833333333333334
+RheinFinanz,Finance,800,Private Equity und Venture Capital sind unser Core Business. Wir finanzieren innovative Tech-Start-ups.,0.75
+NordCapital,Finance,150,Unsere Broker analysieren den Market für beste Opportunities. Das Portfolio-Management wird stetig optimiert.,0.3333333333333333
+SparFonds,Finance,2100,Wir generieren steady Income durch Real Estate Investments. Die Dividende freut unsere Investoren.,0.3076923076923077
+AlphaInvest,Finance,70,Der neue ETF trackt die Performance von Blue-Chip Companies. Low Fees machen das Investment attraktiv.,0.21428571428571427
+PrimeWealth,Finance,400,Family Office Services für High-Net-Worth Individuals. Unser Approach kombiniert Tradition und Innovation.,0.45454545454545453
+GlobalTrade,Finance,950,Forex Trading und Options sind unsere Expertise. Wir bieten High-Speed Execution für Daytrader.,0.3333333333333333
+SecureAsset,Finance,280,Compliance und Regulatory Affairs werden bei uns streng beachtet. Unser Audit-Prozess ist transparent.,0.3333333333333333
+FutureCapital,Finance,60,Seed-Funding für Early-Stage Start-ups ist unsere Mission. Wir prüfen den Business Plan beim Pitch-Deck.,0.4
+WealthGarant,Finance,1800,Pension Funds und Retirement-Planning leicht gemacht. Wir sichern Ihren Standard of Living im Alter.,0.5384615384615384
+BankNova,Finance,3500,Mobile Banking Apps verändern unseren Customer Service. Transactions werden in Real-Time abgewickelt.,0.36363636363636365
+CapitalPeak,Finance,110,Investment Banking und Mergers & Acquisitions Beratung. Wir strukturieren den Deal für optimalen Profit.,0.46153846153846156
+FinTechSolutions,Finance,95,Digitale Wallets und Crypto-Assets erweitern unser Portfolio. Blockchain-based Payments sind die Zukunft.,0.2
+YieldMax,Finance,45,Fixed Income Securities bieten stabile Cashflows. Unsere Analysts bewerten das Credit Risk präzise.,0.38461538461538464
+TrustBank,Finance,4200,Retail Banking und Hypotheken für private Homeowners. Unser Loan-Approval Prozess ist extrem schnell.,0.25
+TradePro,Finance,310,Direct Market Access für professionelle Trader. Die Trading-Plattform bietet fortgeschrittene Charting-Tools.,0.4444444444444444
+AssetGuard,Finance,190,Alternative Investments wie Private Debt generieren Alpha. Wir diversifizieren das Exposure unserer Clients.,0.46153846153846156
+ValueCapital,Finance,260,ESG-Kriterien sind in unserem Investment-Process fest integriert. Sustainable Finance ist ein Mega-Trend.,0.3333333333333333
+FinCore,Finance,85,Payment Processing Services für globale Merchants. Unsere Fee-Structure ist absolut wettbewerbsfähig.,0.1
+AlphaFunds,Finance,140,Mutual Funds mit Fokus auf Emerging Markets. Das Fund-Management evaluiert makroökonomische Data.,0.2727272727272727
+CapitalLink,Finance,550,Wir strukturieren Syndicated Loans für Corporate Clients. Das Underwriting-Syndicate minimiert das Risiko.,0.18181818181818182
+WealthStream,Finance,380,Robo-Advisors übernehmen das automatisierte Rebalancing. Der Algorithmus optimiert das Risk-Reward Ratio.,0.1111111111111111
+MarktKönig,Retail,4500,Wir eröffnen neue Filialen in der gesamten Bundesrepublik. Unsere Kundschaft profitiert von fairen Preisen.,0.07142857142857142
+KaufHaus Meyer,Retail,1200,Unser Sortiment umfasst frische und regionale Lebensmittel. Nachhaltigkeit ist uns ein großes Anliegen.,0.07692307692307693
+TextilWelt,Retail,850,Der neue Katalog bietet Mode für die ganze Familie. Wir garantieren beste Stoffe und feine Verarbeitung.,0.125
+MöbelHausen,Retail,2300,In unseren Baumärkten finden Sie alles für Ihr Zuhause. Fachkundige Beratung ist bei uns selbstverständlich.,0.06666666666666667
+SchuhZentrum,Retail,600,Wir beliefern den Einzelhandel mit hochwertigen Lederwaren. Tradition und Qualität vereinen sich in unseren Produkten.,0.2
+FrischeMarkt,Retail,3200,Täglich frisches Obst und Gemüse direkt vom Erzeuger. Unser Lieferservice bringt den Einkauf bis an die Haustür.,0.11764705882352941
+BäckerBrüder,Retail,150,Unsere Backwaren werden nach alten Familienrezepten gebacken. Handwerkliche Tradition schmeckt man bei jedem Bissen.,0.14285714285714285
+LebensmittelDirekt,Retail,400,Wir bauen unser Netzwerk an regionalen Zulieferern weiter aus. Kurze Transportwege schonen die Umwelt nachhaltig.,0.13333333333333333
+SportWiese,Retail,950,Ausrüstung für Freizeit und Profisportler in großer Auswahl. Unsere Verkäufer beraten Sie gerne bei der Auswahl.,0.0625
+BuchHandel Schmidt,Retail,80,In unserer Buchhandlung finden Sie Literatur für jeden Geschmack. Wir veranstalten regelmäßig Lesungen für Kinder.,0.13333333333333333
+ElektronikMarkt,Retail,2800,Haushaltsgeräte und Unterhaltungselektronik zu besten Preisen. Unsere Werkstatt repariert defekte Geräte schnell und zuverlässig.,0.0
+DrogerieStern,Retail,3500,Pflegeprodukte und Naturkosmetik für das tägliche Wohlbefinden. Wir achten auf umweltfreundliche Verpackungen.,0.08333333333333333
+SpielWunder,Retail,420,Pädagogisch wertvolles Spielzeug für alle Altersklassen. Wir beziehen unsere Holzwaren aus nachhaltiger Forstwirtschaft.,0.23076923076923078
+GartenZentrum,Retail,750,Pflanzen und Saatgut für den heimischen Balkon oder Garten. Unsere Gärtner geben wertvolle Tipps zur Pflege.,0.125
+HeimtierBedarf,Retail,500,"Nahrung und Zubehör für Hunde, Katzen und Kleintiere. Artgerechte Haltung liegt uns besonders am Herzen.",0.06666666666666667
+RadHaus,Retail,120,Fahrräder und Zubehör für den städtischen Verkehr oder Ausflüge. Unsere Mechaniker prüfen jedes Rad vor dem Verkauf.,0.11764705882352941
+BrillenWelt,Retail,340,Unsere Optiker vermessen Ihre Sehstärke mit höchster Präzision. Wir bieten eine große Auswahl an modischen Gestellen.,0.0625
+SchmuckEck,Retail,45,Edle Ringe und Uhren aus den besten Manufakturen Europas. Wir bieten zudem professionelle Reinigungen an.,0.26666666666666666
+ModeHaus Keller,Retail,680,Festliche Kleidung und Alltagsmode für Damen und Herren. Unsere Änderungsschneiderei passt jedes Stück perfekt an.,0.0
+BauMarkt Fuchs,Retail,4100,Werkzeuge und Baumaterialien für Heimwerker und Profis. Bei uns finden Sie alles für die nächste Renovierung.,0.0625
+SchreibWaren Müller,Retail,95,Bedarf für Schule und Büro in ausgezeichneter Qualität. Wir führen auch exklusive Füllfederhalter und Papiere.,0.13333333333333333
+WohnTraum,Retail,1100,Einrichtungsgegenstände und Dekoration für ein gemütliches Zuhause. Unsere Ausstellungsräume inspirieren zu neuen Ideen.,0.0
+AutoTeileShop,Retail,260,Ersatzteile und Pflegeprodukte für alle gängigen Fahrzeugmarken. Wir garantieren eine schnelle Verfügbarkeit der Artikel.,0.14285714285714285
+WeinHandel Weber,Retail,35,Erlesene Tropfen aus den besten Anbaugebieten der Welt. Wir veranstalten wöchentliche Verkostungen in unserem Weinkeller.,0.26666666666666666
+SanitätsHaus,Retail,180,Hilfsmittel und Bandagen für Rehabilitation und Alltag. Fachkundiges Personal nimmt sich Zeit für Ihr Anliegen.,0.13333333333333333
+StahlWerk Müller,Manufacturing,4800,Unsere Gießerei produziert robuste Bauteile für die Automobilindustrie. Wir setzen voll und ganz auf deutsche Ingenieurskunst.,0.0625
+AutoTeile Schmidt,Manufacturing,2100,Mit präziser Frästechnik stellen wir Spezialwerkzeuge her. Qualitätssicherung wird bei uns im Werk streng kontrolliert.,0.26666666666666666
+Maschinenbau Weber,Manufacturing,1500,Die neue Fabrikhalle erhöht unsere Produktionskapazitäten deutlich. Wir schaffen sichere und tarifgebundene Arbeitsplätze in der Region.,0.125
+HolzVerarbeitung Becker,Manufacturing,340,Als Zulieferer für den Möbelbau fertigen wir maßgeschneiderte Holzplatten. Zuverlässigkeit ist unser oberstes Gebot.,0.14285714285714285
+EisenSchmiede,Manufacturing,80,Unsere Anlagenbau-Sparte entwickelt effiziente und langlebige Pumpensysteme. Robustheit zeichnet alle unsere Erzeugnisse aus.,0.16666666666666666
+KunststoffTechnik,Manufacturing,950,Wir spritzen Kunststoffteile für die Verpackungsindustrie. Die Maschinen laufen rund um die Uhr im Schichtbetrieb.,0.06666666666666667
+MetallBau Schulz,Manufacturing,420,Träger und Gerüste für den Hochbau werden hier geschweißt. Sicherheit auf der Baustelle beginnt bei unseren Produkten.,0.058823529411764705
+KabelWerk,Manufacturing,1100,Wir fertigen Kupferkabel und Leitungen für die Elektrotechnik. Strenge Prüfverfahren garantieren fehlerfreie Ware.,0.15384615384615385
+PapierFabrik,Manufacturing,600,Aus recyceltem Altpapier stellen wir hochwertige Kartonagen her. Der Umweltschutz ist in unseren Abläufen fest verankert.,0.1875
+GlasManufaktur,Manufacturing,250,Fensterscheiben und Spezialglas für den modernen Hausbau. Unsere Schmelzöfen gehören zu den modernsten Europas.,0.14285714285714285
+TextilWeberei,Manufacturing,180,Wir weben feste Stoffe für Arbeitskleidung und technische Textilien. Reißfestigkeit wird im hauseigenen Labor geprüft.,0.26666666666666666
+ChemieAnlagenbau,Manufacturing,3200,Wir konstruieren Rohrleitungssysteme für chemische Fabriken. Die Einhaltung aller Sicherheitsnormen ist absolut zwingend.,0.15384615384615385
+NahrungsMittelWerk,Manufacturing,850,In unserer Produktion werden Getreideprodukte schonend verarbeitet. Hygiene und Sauberkeit haben höchste Priorität.,0.07692307692307693
+FahrzeugBau Meyer,Manufacturing,4500,Wir montieren Nutzfahrzeuge und Anhänger für den Güterverkehr. Jedes Fahrzeug verlässt das Werk nach strenger Endkontrolle.,0.1875
+WerkzeugSchmiede,Manufacturing,90,Handgeschmiedete Äxte und Hämmer für das professionelle Handwerk. Unsere Schmiede geben ihr Wissen an die Auszubildenden weiter.,0.0
+DruckereiZentrum,Manufacturing,310,Wir drucken Zeitschriften und Plakate in großen Auflagen. Die Druckmaschinen arbeiten mit umweltschonenden Farben.,0.14285714285714285
+LackFabrik,Manufacturing,460,Industrielacke und Beschichtungen für extremste Wetterbedingungen. Unsere Forschung sucht ständig nach neuen Rezepturen.,0.07692307692307693
+PumpenTechnik,Manufacturing,720,Tauchpumpen und Wasserwerke für die städtische Versorgung. Lange Lebensdauer und einfache Wartung sind garantiert.,0.07142857142857142
+ArmaturenWerk,Manufacturing,530,Wir gießen Ventile und Wasserhähne für sanitäre Anlagen. Das Messing wird in unserer eigenen Gießerei geschmolzen.,0.1875
+ZementFabrik,Manufacturing,890,Baustoffe und Betonmischungen für riesige Infrastrukturprojekte. Der Abbau der Rohstoffe erfolgt direkt im nahen Steinbruch.,0.0
+VerpackungsWerk,Manufacturing,640,Wir falten und kleben Versandkartons für den internationalen Handel. Die Fließbänder sind auf höchste Geschwindigkeit optimiert.,0.1875
+KranBau,Manufacturing,1300,Turmdrehkrane und Hebebühnen verlassen täglich unser Werksgelände. Belastungstests sichern die Funktionalität unter Schwerlast.,0.0
+SchiffbauWerft,Manufacturing,3800,Wir schweißen Stahlrümpfe für Frachtschiffe und Fähren. Die Handwerker arbeiten bei jedem Wetter im Trockendock.,0.13333333333333333
+TürenFabrik,Manufacturing,270,Brandschutztüren und Sicherheitsschlösser aus massiven Metallen. Einbruchschutz beginnt bereits bei der sorgfältigen Fertigung.,0.07692307692307693
+BlechBearbeitung,Manufacturing,140,Wir stanzen und biegen Bleche nach genauen Kundenvorgaben. Die CNC-Maschinen arbeiten auf den Millimeter genau.,0.2857142857142857
