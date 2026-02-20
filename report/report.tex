@@ -1,0 +1,123 @@
+\documentclass[12pt, a4paper]{article}
+
+% --- Packages for Layout and Typography ---
+\usepackage[utf8]{inputenc}
+\usepackage{geometry}
+\geometry{a4paper, margin=2.5cm} % Sufficient margins
+\usepackage{setspace}
+\onehalfspacing % 1.5 line spacing
+\usepackage{mathptmx} % Times New Roman font
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{microtype}
+
+% --- Packages for Bibliography ---
+\usepackage{natbib}
+\bibliographystyle{apalike} % (author, year) citation style
+
+\begin{document}
+
+% ==========================================
+% i) Title Page (1st page)
+% ==========================================
+\begin{titlepage}
+    \centering
+    \vspace*{4cm}
+    {\Huge \textbf{Evaluating Anglicism Usage in Corporate Communications}}\\[1.5cm]
+    \\[2cm]
+    
+    {\large \textbf{Mahdi Esmaeili Daraei}}\\[0.5cm]
+    {\large Master of Data Science}\\[0.5cm]
+    {\large TU Dortmund}\\[2cm]
+    
+    {\large \today}
+    \vfill
+\end{titlepage}
+
+% ==========================================
+% ii) Table of Contents (2nd page)
+% ==========================================
+\newpage
+\tableofcontents
+\newpage
+
+% ==========================================
+% iii) Introduction
+% ==========================================
+\section{Introduction}
+The use of English terminology (anglicisms) in non-English corporate communications has increased dramatically. This report presents a methodological demonstration of evaluating anglicism frequency within German corporate public relations texts. For this purpose, a synthetic dataset was generated via a Large Language Model (LLM). This project applies Natural Language Processing (NLP) to extract features and statistical methods to analyze the frequency of anglicisms in different corporate sectors. The main result indicates that the industry sector fundamentally dictates English usage, with Tech and Finance exhibiting significantly higher anglicism adoption than Retail or Manufacturing.
+
+% ==========================================
+% iv) Description of the problem
+% ==========================================
+\section{Description of the Problem}
+The primary task is to quantify and predict the usage of English terminology within German corporate texts based on company characteristics. Because real-world corporate data of this specific nature is proprietary, the dataset ($N=100$) was synthetically generated using an LLM. The variables include \textit{company\_name} (nominal), \textit{sector} (categorical: Tech, Finance, Retail, Manufacturing), \textit{employees} (metric/ratio), and \textit{pr\_text} (unstructured text). The target variable, \textit{anglicism\_score} (metric/continuous), represents the calculated ratio of English words to total valid tokens. 
+
+It must be noted that predictive machine learning on a dataset with only two features and 100 rows is practically limited; therefore, the modeling in this report serves primarily as a demonstration of technical proficiency.
+
+% ==========================================
+% v) Methods
+% ==========================================
+\section{Methods}
+This section details the analytical techniques applied to the dataset.
+\subsection{Natural Language Processing (NLP)}
+To extract the target variable, tokenization was performed utilizing the \texttt{spaCy} library, cross-referenced dynamically against the \texttt{NLTK} English corpus.
+
+\subsection{Ordinary Least Squares (OLS) Regression}
+To model the relationship between the continuous anglicism score and the independent variables, an OLS regression was fitted. The model takes the form:
+\begin{equation}
+    Y = \beta_0 + \beta_1 X_{scaled} + \beta_2 D_{sector} + \epsilon
+\end{equation}
+where $Y$ is the anglicism score, $X_{scaled}$ represents the standardized employee count, and $D_{sector}$ represents the dummy-encoded sector variables.
+
+\subsection{Machine Learning Algorithms}
+To explore latent structures within the dataset, \textbf{K-Means clustering} ($k=4$) was applied as an unsupervised method. This algorithm partitions observations into clusters by minimizing Euclidean distance. Additionally, a \textbf{Random Forest Classifier} was utilized to predict binary classifications of "High" versus "Low" anglicism usage.
+
+% ==========================================
+% vi) Evaluation
+% ==========================================
+\section{Evaluation}
+\subsection{Descriptive Analysis}
+Exploratory analysis reveals distinct linguistic boundaries. Finance and Tech sectors exhibited high English integration (mean scores of 0.357 and 0.352, respectively), while Manufacturing (0.129) and Retail (0.113) relied almost exclusively on German. 
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]{plots/boxplot_sector.png}
+    \caption{Distribution of Anglicism Scores by Corporate Sector}
+    \label{fig:boxplot}
+\end{figure}
+
+As seen in Figure \ref{fig:boxplot}, the variance between sectors is highly pronounced. A One-Way ANOVA confirmed this statistical significance ($F = 35.44$, $p < 0.001$). Applying the OLS method, the regression (Adjusted $R^2 = 0.510$) confirmed that company size has no statistically significant impact on English usage ($p=0.344$) when controlling for sector. 
+
+\subsection{Machine Learning Results}
+To evaluate unsupervised learning capabilities, K-Means clustering was applied to the standardized continuous variables. As visualized in Figure \ref{fig:kmeans}, the algorithm identified natural mathematical groupings based on Euclidean distance. However, these decision boundaries failed to align with the actual categorical sectors. This mismatch demonstrates that unsupervised distance-based methods are insufficient for capturing categorical corporate cultures in this dataset.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]{plots/kmeans_clusters.png}
+    \caption{K-Means Decision Boundaries vs. Actual Sectors}
+    \label{fig:kmeans}
+\end{figure}
+
+In the supervised classification task, both the Logistic Regression and Random Forest models achieved an accuracy of 85.0\%. This performance shows that the patterns in the dataset are relatively straightforward, meaning that a complex tree model was not strictly necessary. Ultimately, both models successfully reinforced our earlier statistical findings: a company's industry sector is a strong, clear predictor of its anglicism usage.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]{plots/feature_importance.png}
+    \caption{Aggregated Random Forest Feature Importance}
+    \label{fig:feat_imp}
+\end{figure}
+
+As shown in Figure \ref{fig:feat_imp}, the aggregated sector feature outweighs the employee count in predictive importance.
+
+% ==========================================
+% vii) Summary
+% ==========================================
+\section{Summary}
+This project successfully analyzed how often English words appear in German corporate texts using standard NLP and machine learning methods. The results show that a company's industry sector is the primary factor driving its use of English, while the size of the company has no meaningful effect. Because the data was generated artificially, we cannot draw broad cultural conclusions from this specific dataset. However, the methodology proves that automated text analysis combined with statistical regression is a highly effective way to measure language trends. Future research should include more detailed company characteristics to create stronger predictive models.
+
+
+\end{document}
